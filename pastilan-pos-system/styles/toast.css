@@ -1,0 +1,49 @@
+/* Toast Notifications */
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: var(--space-md) var(--space-lg);
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  max-width: 300px;
+  opacity: 0;
+  transform: translateY(100px);
+  transition: all var(--transition-normal);
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.toast-success {
+  border-color: var(--color-success);
+  background-color: rgba(76, 175, 80, 0.1);
+  color: #a5d6a7;
+}
+
+.toast-error {
+  border-color: var(--color-error);
+  background-color: rgba(244, 67, 54, 0.1);
+  color: #ffb3b3;
+}
+
+.toast-warning {
+  border-color: var(--color-warning);
+  background-color: rgba(255, 152, 0, 0.1);
+  color: #ffcc80;
+}
+
+.toast-info {
+  border-color: var(--color-info);
+  background-color: rgba(33, 150, 243, 0.1);
+  color: #90caf9;
+}

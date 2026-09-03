@@ -1,0 +1,256 @@
+/* Inventory Management Styles */
+
+.inventory-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.status-card {
+  background-color: var(--color-bg-secondary);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.status-card.all {
+  border-color: var(--color-accent);
+}
+
+.status-card.good {
+  border-color: var(--color-success);
+}
+
+.status-card.warning {
+  border-color: var(--color-warning);
+}
+
+.status-card.error {
+  border-color: var(--color-error);
+}
+
+.status-count {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+}
+
+.status-card.all .status-count {
+  color: var(--color-accent);
+}
+
+.status-card.good .status-count {
+  color: var(--color-success);
+}
+
+.status-card.warning .status-count {
+  color: var(--color-warning);
+}
+
+.status-card.error .status-count {
+  color: var(--color-error);
+}
+
+.status-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+.status-low { background-color: #fff4e5; }
+.status-expired { background-color: #ffe5e5; }
+.status-expiring { background-color: #fff8e1; }
+.status-good { background-color: #e5ffe5; }
+
+.stock-status { font-weight: bold; }
+
+.inventory-controls {
+  display: flex;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.inventory-table-wrapper {
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+}
+
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.inventory-table thead {
+  background-color: var(--color-bg-tertiary);
+}
+
+.inventory-table th {
+  padding: var(--space-md) var(--space-lg);
+  text-align: left;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inventory-table td {
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.inventory-table tbody tr:hover {
+  background-color: var(--color-bg-tertiary);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.stock-status {
+  display: inline-block;
+  padding: 0.25rem var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-good {
+  background-color: rgba(76, 175, 80, 0.2);
+  color: #a5d6a7;
+}
+
+.status-low {
+  background-color: rgba(255, 152, 0, 0.2);
+  color: #ffcc80;
+}
+
+.status-expired {
+  background-color: rgba(244, 67, 54, 0.2);
+  color: #ffb3b3;
+}
+
+.status-expiring {
+  background-color: rgba(255, 193, 7, 0.2);
+  color: #ffd54f;
+}
+
+.btn-small {
+  padding: 0.25rem var(--space-md);
+  font-size: var(--font-size-xs);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-tertiary);
+  color: var(--color-text);
+}
+
+.btn-small:hover {
+  background-color: var(--color-bg);
+}
+
+.btn-warning {
+  background-color: var(--color-warning);
+  color: white;
+  border-color: var(--color-warning);
+}
+
+.btn-warning:hover {
+  background-color: #e68900;
+  border-color: #e68900;
+}
+
+.btn-success {
+  background-color: var(--color-success);
+  color: white;
+  border-color: var(--color-success);
+}
+
+.btn-success:hover {
+  background-color: #45a049;
+  border-color: #45a049;
+}
+
+.btn-danger {
+  background-color: var(--color-error);
+  color: white;
+  border-color: var(--color-error);
+}
+
+.btn-danger:hover {
+  background-color: #d32f2f;
+  border-color: #d32f2f;
+}
+
+.btn-adjust {
+  padding: 0.25rem var(--space-md);
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: var(--font-size-xs);
+  transition: all var(--transition-fast);
+}
+
+.btn-adjust:hover {
+  background-color: var(--color-primary-light);
+}
+
+.product-form {
+  padding: var(--space-lg);
+}
+
+.form-control {
+  padding: var(--space-md);
+  background-color: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.form-actions {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.btn-secondary {
+  background-color: var(--color-bg-tertiary);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  padding: var(--space-md) var(--space-lg);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-bg);
+}
+
+@media (max-width: 768px) {
+  .inventory-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .inventory-controls {
+    flex-direction: column;
+  }
+}
